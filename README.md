@@ -1,29 +1,30 @@
-# Portfolio — Sanka Dimpu Sri Chaitanya
+# Sanka Dimpu Sri Chaitanya · Java developer portfolio
 
-This repository contains a single-file portfolio site for Sanka Dimpu Sri Chaitanya. It showcases an entry-level full-stack developer profile with sections for About, Skills, Projects, Certifications, and Education.
+[Open portfolio](https://portfolio-ecru-tau-m4efwoxvmm.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sanka-dimpusri-chaitanya-aaa6ab27a) · [GitHub](https://github.com/chaitanya7240/)
 
-Files
-- `portfolio.html` — The complete HTML/CSS/JS portfolio page (single-file site).
-- `README.md` — This file.
+I’m a Computer Science and Engineering graduate focused on Java, SQL and web applications. This site connects my skills with projects you can try in a browser.
 
-How to view locally
-1. Clone the repository:
-   git clone https://github.com/chaitanya7240/portfolio.git
-2. Open `portfolio.html` in your browser, or serve the folder with a small HTTP server:
-   - Python 3: `python -m http.server 8000` and open `http://localhost:8000/portfolio.html`
-   - Node (http-server): `npx http-server` and open the provided URL.
+## Featured projects
 
-Notes & customization
-- Resume download button: The `Download Resume` button currently shows an alert (see the script at the bottom of `portfolio.html`). Replace the alert handler by setting `window.location.href` to a hosted resume PDF URL or update the anchor to a direct link.
-- Links: Update the social and project links in `portfolio.html` to point to your live demos and repositories.
-- Deployment: You can publish this site using GitHub Pages. In the repository settings -> Pages, set the source to the default branch and the root folder. The site will be available at `https://<username>.github.io/<repo>`.
+| Project | What to try | Links |
+| --- | --- | --- |
+| PrepHire | Practise interviews, review answer feedback and check how a résumé matches a job description. | [Demo](https://ai-interviewer-dun-beta.vercel.app/) · [Source](https://github.com/chaitanya7240/AI-INTERVIEWER) |
+| FastCart | Explore a searchable catalog, filter by price and rating, and manage a shopping cart. | [Demo](https://fastcart-delta.vercel.app/) · [Source](https://github.com/chaitanya7240/E-Commers-/tree/fastcart-production) |
+| College Website | Browse courses, campus facilities and admissions information on mobile or desktop. | [Demo](https://chaitanya7240.github.io/college-web-apploication-/) · [Source](https://github.com/chaitanya7240/college-web-apploication-) |
 
-Tech
-- HTML, CSS, minimal JavaScript. Uses Google Fonts.
+## Explore the site
 
-Contact
-- Email: sric7240@gmail.com
-- LinkedIn: https://www.linkedin.com/in/sanka-dimpusri-chaitanya-aaa6ab27a
+- Move the pointer over the floating 3D stack. Select Java, React or SQL to open the matching skill area.
+- Switch themes. The browser remembers your choice.
+- Open **Résumé** and choose **Print / Save PDF** to keep a copy.
+- Use the keyboard or the mobile menu to navigate. The interface respects reduced-motion preferences.
 
-License
-This repository is provided as-is. Add a LICENSE file if you want to apply an open-source license.
+## Run locally
+
+Open [index.html](index.html) in a browser or run `python -m http.server 8000` from the project folder and visit [localhost:8000](http://localhost:8000). No package installation is required.
+
+The page uses HTML, CSS 3D transforms, inline SVG and JavaScript. Edit the project cards and résumé together in `index.html` when adding new work.
+
+## Deployment
+
+The [portfolio production branch](https://github.com/chaitanya7240/E-Commers-/tree/portfolio-production) supplies the Vercel site. Its build publishes only the portfolio page. Keep that copy in sync with [the portfolio repository](https://github.com/chaitanya7240/portfolio). FastCart has a separate production branch.
